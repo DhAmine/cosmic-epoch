@@ -1,0 +1,14 @@
+Some(([
+    "com.system76.CosmicAppletPower",
+    "dev.local.CosmicAppletWorkspacesPill",
+], [
+    "dev.local.CosmicAppletSysmon",
+    "dev.local.CosmicAppletClipboardHistory",
+    "com.system76.CosmicAppletInputSources",
+    "com.system76.CosmicAppletStatusArea",
+    "dev.local.CosmicAppletAppVolume",
+    "com.system76.CosmicAppletAudio",
+    "com.system76.CosmicAppletBluetooth",
+    "com.system76.CosmicAppletNetwork",
+    "com.system76.CosmicAppletNotifications",
+]))

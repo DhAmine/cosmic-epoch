@@ -4,20 +4,20 @@
     branch = master
 [submodule "cosmic-comp"]
     path = cosmic-comp
-    url = https://github.com/pop-os/cosmic-comp
-    branch = master
+	url = https://github.com/DhAmine/cosmic-comp.git
+	branch = custom-desktop
 [submodule "cosmic-panel"]
     path = cosmic-panel
     url = https://github.com/pop-os/cosmic-panel
     branch = master
 [submodule "cosmic-applets"]
     path = cosmic-applets
-    url = https://github.com/pop-os/cosmic-applets
-    branch = master
+	url = https://github.com/DhAmine/cosmic-applets.git
+	branch = custom-desktop
 [submodule "cosmic-applibrary"]
 	path = cosmic-app-library
-    url = https://github.com/pop-os/cosmic-applibrary
-    branch = master
+	url = https://github.com/DhAmine/cosmic-app-library.git
+	branch = custom-desktop
 [submodule "cosmic-launcher"]
     path = cosmic-launcher
     url = https://github.com/pop-os/cosmic-launcher
@@ -52,8 +52,8 @@
     branch = master
 [submodule "cosmic-notifications"]
     path = cosmic-notifications
-    url = https://github.com/pop-os/cosmic-notifications
-    branch = master
+	url = https://github.com/DhAmine/cosmic-notifications.git
+	branch = custom-desktop
 [submodule "cosmic-icons"]
     path = cosmic-icons
     url = https://github.com/pop-os/cosmic-icons.git
@@ -80,8 +80,8 @@
     branch = master
 [submodule "cosmic-files"]
     path = cosmic-files
-    url = https://github.com/pop-os/cosmic-files.git
-    branch = master
+	url = https://github.com/DhAmine/cosmic-files.git
+	branch = custom-desktop
 [submodule "cosmic-store"]
     path = cosmic-store
     url = https://github.com/pop-os/cosmic-store.git
